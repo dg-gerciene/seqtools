@@ -1,0 +1,9 @@
+[project]
+name = "seqtools"
+version = "0.1.0"
+description = "A small, tested Python toolkit for basic DNA sequence analysis"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
